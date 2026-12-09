@@ -76,14 +76,14 @@
             <div class="nav-panel" role="menu" aria-label="About submenu">
               <a href="about.html#about" role="menuitem">About Us</a>
               <a href="about.html#locations" role="menuitem">Our Location</a>
-              <a href="about.html#value" role="menuitem">Our Value</a>
+              <a href="about.html#value" role="menuitem">Our Values</a>
               <a href="about.html#identity" role="menuitem">Our Identity</a>
             </div>
           </div>
           <div class="nav-group">
             <a href="engineering.html" class="nav-link" aria-haspopup="true" aria-expanded="false">Engineering</a>
             <div class="nav-panel" role="menu" aria-label="Engineering submenu">
-              <a href="engineering.html#segments" role="menuitem">Business</a>
+              <a href="engineering.html#segments" role="menuitem">Supply Routes</a>
               <a href="engineering.html#products" role="menuitem">Our Products</a>
             </div>
           </div>
@@ -104,14 +104,14 @@
           <a href="index.html" class="px-2 py-2 rounded hover:bg-gray-50">Home</a>
           <a href="about.html" class="px-2 py-2 rounded hover:bg-gray-50">About</a>
           <div class="ms-3">
-            <a href="about.html#about" class="block px-2 py-1 text-gray-600">Our Story</a>
+            <a href="about.html#about" class="block px-2 py-1 text-gray-600">About Us</a>
             <a href="about.html#locations" class="block px-2 py-1 text-gray-600">Our Location</a>
-            <a href="about.html#value" class="block px-2 py-1 text-gray-600">Our Value</a>
+            <a href="about.html#value" class="block px-2 py-1 text-gray-600">Our Values</a>
             <a href="about.html#identity" class="block px-2 py-1 text-gray-600">Our Identity</a>
           </div>
           <a href="engineering.html" class="px-2 py-2 rounded hover:bg-gray-50">Engineering</a>
           <div class="ms-3">
-            <a href="engineering.html#segments" class="block px-2 py-1 text-gray-600">Business</a>
+            <a href="engineering.html#segments" class="block px-2 py-1 text-gray-600">Supply Routes</a>
             <a href="engineering.html#products" class="block px-2 py-1 text-gray-600">Our Products</a>
           </div>
           <a href="services.html" class="px-2 py-2 rounded hover:bg-gray-50">Services</a>
@@ -195,6 +195,7 @@
                 <button id="submitBtn" class="px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white">Send</button>
                 <span id="formStatus" class="text-sm"></span>
               </div>
+              <p class="text-xs text-slate-500">We use the details you send only to respond to your enquiry, in line with Singapore's Personal Data Protection Act (PDPA).</p>
             </form>
           </div>
 
@@ -203,7 +204,9 @@
               <h3 class="font-semibold text-lg">Company Details</h3>
               <dl class="mt-2 text-sm text-slate-700 space-y-1">
                 <div><dt class="font-semibold">Address</dt><dd>60 Paya Lebar Road, #06-28, Paya Lebar Square, Singapore 409051</dd></div>
+                <div><dt class="font-semibold">Tel</dt><dd><a class="underline" href="tel:+6588649858">+65 8864 9858</a></dd></div>
                 <div><dt class="font-semibold">Email</dt><dd><a class="underline" href="mailto:admin@pipelinkglobal.com">admin@pipelinkglobal.com</a></dd></div>
+                <div><dt class="font-semibold">UEN</dt><dd>202510504C</dd></div>
               </dl>
             </div>
           </aside>
@@ -215,8 +218,8 @@
   <footer class="py-10 border-t">
     <div class="container px-6 text-sm text-gray-600 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <img src="images/pipelink-icon.png" alt="" class="w-6 h-6 rounded" />
-        <span>&copy; <span id="year"></span> Pipelink Global Trading Pte. Ltd.</span>
+        <img src="images/pipelink-icon.png" alt="Pipelink Global Trading" class="w-6 h-6 rounded" />
+        <span>&copy; <span id="year"></span> Pipelink Global Trading Pte. Ltd. · UEN 202510504C · 60 Paya Lebar Road, #06-28, Paya Lebar Square, Singapore 409051</span>
       </div>
       <a href="#top" class="px-3 py-1 rounded-lg border hover:bg-gray-50">Back to top ↑</a>
     </div>
@@ -354,14 +357,14 @@
     if (!overlay || !openBtn || !closeBtn || !input || !results) return;
 
     const SITE_INDEX = [
-      { href:"Index.html#who", title:"Home – Who We Are", text:"Overview and capabilities" },
-      { href:"about.html#about", title:"About – Our Story", text:"Company background and what we do" },
+      { href:"index.html#who", title:"Home – Who We Are", text:"Overview and capabilities" },
+      { href:"about.html#about", title:"About – About Us", text:"Company background and what we do" },
       { href:"about.html#locations", title:"About – Our Location", text:"Global coverage and markers" },
-      { href:"about.html#value", title:"About – Our Value", text:"Strategic value proposition" },
+      { href:"about.html#value", title:"About – Our Values", text:"Strategic value proposition" },
       { href:"about.html#identity", title:"About – Our Identity", text:"Identity and positioning" },
-      { href:"engineering.html#segments", title:"Engineering – Business", text:"Business segments" },
+      { href:"engineering.html#segments", title:"Engineering – Supply Routes", text:"Direct mill supply and Indonesia processing" },
       { href:"engineering.html#products", title:"Engineering – Our Products", text:"PL6/PL8, linepipe, OCTG, stainless, mechanical" },
-      { href:"services.html#solutions", title:"Services", text:"End-to-end offerings" },
+      { href:"services.html#solutions", title:"Services", text:"Sourcing, heat treatment, threading, inspection, documentation and logistics" },
       { href:"contact.html#contact", title:"Contact", text:"Contact form and details" }
     ];
 
