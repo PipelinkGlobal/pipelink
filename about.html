@@ -338,6 +338,8 @@
   }
   mobileBtn && mobileBtn.addEventListener('click', ()=> toggleMobile());
   mobileBack && mobileBack.addEventListener('click', ()=> toggleMobile(false));
+  mobileMenu && mobileMenu.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=> toggleMobile(false)));
+  document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') toggleMobile(false); });
 
   // ===== Smooth anchors =====
   const header = document.getElementById('siteHeader');
